@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+  position: absolute;
+  top: 0;
+  height: 70px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  color: aliceblue;
+  
+}
+.navbar ul {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 50px;
+ list-style: none;
+}
+.navbar ul li a{
+   text-decoration: none;
+    color: white;
+    font-size: small;
+}
+.navbar{
+  padding-left: 30px;
+}
+.video{
+  object-fit: cover;
+  width: 100%;
+  height: 100vh;
+}
+.racing-page{
+ text-align: center;
+ margin-top: -200px;
+ color: white;
+ font-size: large;
+}
+.card{
+  display: flex;
+  padding-left: 170px;
+  padding-right: 180px;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+.card-one{
+  margin-top: 140px;
+  font-family:'Times New Roman', Times, serif;
+}
+.btn{
+  width: 120px;
+  height: 35px;
+  background: black;
+  color: #fff;
+  border: 1px solid black;
+  cursor: pointer;
+  text-transform: uppercase;
+  border-radius: 10px;
+}
+.btn:hover {
+  background: white;
+  color:black ;
+}
+.view-all{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.btn-2{
+  width: 20px;
+  height: 20px;
+  border: 2px solid red;
+  border-radius: 50%;
+}
+.bold{
+width: 5px;
+  height: 5px;
+  border: 3px solid black;
+  border-radius: 50%;
+}
+.news{
+  border: none;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: large;
+}
+.img-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+}
+.section-04{
+  width: 100%;
+  text-align: center;
+  background-color: gray;
+  padding: 100px;
+  color: white;
+}
+.btn-red{
+  width: 220px;
+  height: 60px;
+  color: white;
+  background-color: red;
+  border: none;
+}
+.btn-red:hover{
+  color: white;
+  background-color: darkred;
+}
+.table{
+  display: flex;
+  color: white;
+  background-color: black;
+  text-align: center;
+  list-style: none;
+  justify-content: space-between;
+  padding: 50px;
+}
+h4{
+ font-family:'Courier New', Courier, monospace;
+}
+li{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size:x-small;
+}
+.logo{
+  color: white;
+  background-color: black;
+  padding: 50px;
+}
+.logo-one{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 90px;
+  padding-bottom: 20px;
+}
+.logo-two{
+  padding-top: 10px;
+  display: flex;
+  gap: 269px;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 90px;
+}
+
+
+.footer{
+  background-color: black;
+  color: gray;
+  text-align: center;
+  font-size: small;
+  padding: 50px;
+}
+.end{
+  background-color: gray;
+  padding-top: 20px;
+}
+.end-one ul{
+    display: flex;
+    gap: 50px;
+    padding: 30px;
+    
+}
+.end-one ul li{
+ text-decoration: none;
+ list-style: none;
+ font-size: small;
+ 
+}
+.end-two ul{
+  display: flex;
+    gap: 50px;
+  padding-left: 30px;
+  padding-bottom: 40px;
+}
+.end-two ul li{
+ text-decoration: none;
+ list-style: none;
+ font-size: small;
+}
+.ending{
+  background-color: black;
+ text-align: center;
+ padding-top: 8px;
+ padding-bottom: 8px;
+}
